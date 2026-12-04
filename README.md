@@ -4,6 +4,9 @@
 [![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
+## 🌐 Live Demo
+Access the live application here: [Medical Insurance Cost Predictor](https://mijoxhtdl95yagw9lwdrny.streamlit.app/)
+
 ## 📖 Overview
 The **Medical Insurance Cost Predictor** is an advanced, interactive machine learning application designed to estimate individual medical insurance charges. By utilizing a high-performance **Random Forest Regressor** model trained on demographic and health-related data, the application provides data-driven cost predictions, allowing users to understand the financial implications of various health factors.
 
@@ -49,7 +52,12 @@ _estimators: 2000
     *   max_depth: 8
     *   min_samples_split: 6
     *   min_samples_leaf: 10
-*   **Evaluation Metrics:** High R2 score, minimized Mean Absolute Error (MAE).
+
+### Model Performance Metrics
+*   **R2 Score:** 0.8794
+*   **Mean Squared Error:** 18,725,840.52
+*   **Mean Absolute Error:** 2,432.54
+*   **Mean Absolute Percentage Error:** 0.2823
 
 ## ✍️ Author
 **bruzz-bruzz**
