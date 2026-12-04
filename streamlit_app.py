@@ -1,13 +1,16 @@
 import streamlit as st
 
-st.set_page_config(page_title="Medical Insurance Predictor", page_icon="🏥")
+home_page = st.Page("streamlit_app.py", title="Home", icon="🏠")
+predictor_page = st.Page("predictor.py", title="Predictor", icon="🏥")
+about_page = st.Page("about.py", title="About", icon="ℹ️")
 
-st.title("🏥 Medical Insurance Cost Predictor")
+pg = st.navigation([home_page, predictor_page, about_page])
+pg.run()
+
+st.title("🏠 Medical Insurance Cost Predictor")
 st.markdown("""
 Welcome to the Medical Insurance Cost Predictor app. This tool helps you estimate medical insurance costs based on personal health information.
 
 ### Navigation
-- **Home**: Overview of the project.
-- **Predictor**: Access the machine learning model to get your cost estimate.
-- **About**: Detailed information about the model, dataset, and technology stack.
+Use the sidebar to explore the different sections of this application.
 """)
