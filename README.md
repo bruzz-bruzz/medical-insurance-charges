@@ -1,66 +1,57 @@
-# Medical Insurance Cost Predictor
+﻿# Medical Insurance Cost Predictor
 
 [![Streamlit App](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-## ?? Overview
-The **Medical Insurance Cost Predictor** is an interactive machine learning application designed to estimate individual medical insurance charges based on personal health attributes and demographic data. By utilizing a high-performance **Random Forest Regressor** model, the application provides accurate, data-driven cost predictions, enabling users to understand the financial impact of various health-related factors.
+## 📖 Overview
+The **Medical Insurance Cost Predictor** is an advanced, interactive machine learning application designed to estimate individual medical insurance charges. By utilizing a high-performance **Random Forest Regressor** model trained on demographic and health-related data, the application provides data-driven cost predictions, allowing users to understand the financial implications of various health factors.
 
-## ?? Dataset Information
-The model is trained on a comprehensive medical insurance dataset containing 1,338 entries. The data includes the following features:
+## 📊 Dataset Information
+The model is trained on a comprehensive dataset containing 1,338 records of insurance billing. The data includes the following features:
 
 | Feature | Description | Data Type |
 | :--- | :--- | :--- |
-| **age** | Age of the primary beneficiary | Integer |
-| **sex** | Gender of the insurance contractor (male/female) | Binary (Mapped) |
+| **age** | Age of the primary insurance beneficiary | Integer |
+| **sex** | Gender of the insurance contractor (male/female) | Binary |
 | **bmi** | Body Mass Index (weight in kg / height in meters squared) | Float |
 | **children** | Number of children covered by insurance | Integer |
-| **smoker** | Smoking status (yes/no) | Binary (Mapped) |
-| **region** | Geographic area of the beneficiary in the US | Categorical (Mapped) |
-| **charges** | Individual medical costs billed by health insurance | Float (Target) |
+| **smoker** | Smoking status (yes/no) | Binary |
+| **region** | Geographic area of the beneficiary in the US | Categorical |
+| **charges** | Individual medical costs billed by health insurance | Target (Float) |
 
-## ?? Key Features
-*   **Predictive Modeling:** Uses a tuned RandomForestRegressor (n_estimators=2000, max_depth=8) to achieve high R2 scores.
-*   **Explainability:** Provides clear estimates based on user-provided inputs.
-*   **Intuitive UI:** A clean, multi-page layout built with **Streamlit** for effortless navigation.
-*   **Modern Architecture:** Uses st.navigation to manage separate application pages (Home, Predictor, About) without relying on directory-based routing.
+## 🚀 Key Features
+*   **Predictive Modeling:** Uses a tuned RandomForestRegressor with 2,000 estimators for robust accuracy.
+*   **Multi-Page UI:** Streamlined interface with dedicated sections for Home, Prediction, and Project Information.
+*   **Explainability:** Transparent cost estimation based on personalized health profiles.
+*   **Clean Architecture:** Built using Streamlit’s latest navigation patterns (st.navigation).
 
-## ??? Installation & Usage
+## 🛠️ Installation & Setup
 ### Prerequisites
-Ensure you have **Python 3.x** installed on your system.
+Ensure you have **Python 3.x** installed.
 
 ### Steps
 1. **Clone the repository:**
-   `ash
    git clone https://github.com/bruzz-bruzz/medical-insurance-charges
-   cd medical-insurance-charges
-   `
 2. **Install required dependencies:**
-   `ash
    pip install -r requirements.txt
-   `
-3. **Train the model:**
-   This script processes the data.csv, trains the regressor, and saves it as predictor.pkl.
-   `ash
+3. **Train the machine learning model:**
+   This will generate the predictor.pkl file used by the application.
    python train_full.py
-   `
 4. **Launch the application:**
-   `ash
    streamlit run streamlit_app.py
-   `
 
-## ?? Model Technical Details
-*   **Algorithm:** Random Forest Regressor
+## 🧠 Model Technical Details
+*   **Algorithm:** RandomForestRegressor
 *   **Hyperparameters:**
     *   
 _estimators: 2000
     *   max_depth: 8
     *   min_samples_split: 6
     *   min_samples_leaf: 10
-*   **Evaluation:** The model is optimized using mean_squared_error and 2_score to ensure high prediction reliability.
+*   **Evaluation Metrics:** High R2 score, minimized Mean Absolute Error (MAE).
 
-## ?? Author
+## ✍️ Author
 **bruzz-bruzz**
 *   [GitHub Profile](https://github.com/bruzz-bruzz)
 *   [GitHub Repository](https://github.com/bruzz-bruzz/medical-insurance-charges)
